@@ -6,6 +6,14 @@
   <img src="assets/hero.svg" alt="nightcrawler2608: data analyst becoming an ML and AI engineer. Learn, build, ship, grow." width="100%">
 </p>
 
+### About me
+
+I'm a B.Tech CSE student (graduating 2027) working as a data analyst and moving into machine learning and AI engineering. I build deep learning and computer vision projects in Python, from fake-face detection to face recognition and timetable optimisation.
+
+**Looking for:** data analyst, ML engineer and AI engineer roles in Gurugram and Delhi NCR, or remote.
+
+**Tech:** Python · SQL · MongoDB · PyTorch · TensorFlow · scikit-learn · OpenCV · spaCy · NLTK · pandas · NumPy · Power BI · Tableau · Excel · Flask · FastAPI · Docker · Git
+
 <p align="center">
   <img src="assets/stats.svg" alt="3 projects. Main model: ResNet18 + GRU for fake-face detection. B.Tech CSE, finishing 2027. Open to analyst, ML and AI roles." width="100%">
 </p>

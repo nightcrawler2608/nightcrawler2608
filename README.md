@@ -33,5 +33,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" alt="Let's build. Open to analyst, ML engineer and AI engineer roles." width="100%">
+  <a href="mailto:aryandahiya2608@gmail.com"><img src="assets/footer.svg" alt="Let's build. Open to analyst, ML engineer and AI engineer roles. Email aryandahiya2608@gmail.com" width="100%"></a>
 </p>
+
+<p align="center"><b>Say hi:</b> <a href="mailto:aryandahiya2608@gmail.com">aryandahiya2608@gmail.com</a></p>

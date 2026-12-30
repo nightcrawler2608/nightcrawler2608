@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" alt="3 projects. Main model: ResNet18 + GRU for fake-face detection. B.Tech CSE, finishing 2027. Next exam: GATE DA, February 2027." width="100%">
+  <img src="assets/stats.svg" alt="3 projects. Main model: ResNet18 + GRU for fake-face detection. B.Tech CSE, finishing 2027. Open to analyst, ML and AI roles." width="100%">
 </p>
 
 <p align="center">

@@ -25,7 +25,9 @@ jobs:
 
       - name: Publish the images to the output branch
         run: |
-          cd dist
+          mkdir -p "$RUNNER_TEMP/snake-out"
+          cp dist/*.svg "$RUNNER_TEMP/snake-out/"
+          cd "$RUNNER_TEMP/snake-out"
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

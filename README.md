@@ -1,16 +1,25 @@
-## Hi there 👋
+<!-- Profile README for github.com/nightcrawler2608 (version B, bold cards).
+     Goes in a public repo named exactly "nightcrawler2608", with the assets/ folder beside it.
+     Headings use the Anton font (Vernon Adams, SIL Open Font License), embedded as a small subset. -->
 
-<!--
-**nightcrawler2608/nightcrawler2608** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="assets/hero.svg" alt="nightcrawler2608: data analyst becoming an ML and AI engineer. Learn, build, ship, grow." width="100%">
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="assets/stats.svg" alt="3 projects. Main model: ResNet18 + GRU for fake-face detection. B.Tech CSE, finishing 2027. Next exam: GATE DA, February 2027." width="100%">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="assets/path.svg" alt="Career path: data analyst, ML engineer, AI engineer, PhD. Toolbox: Python, SQL, MongoDB, PyTorch, TensorFlow, scikit-learn, OpenCV, NLP, pandas, Power BI, Tableau, Flask, FastAPI, Git, Docker, Jupyter." width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/card-antispoofing.svg" alt="Anti-Spoofing: spots fake faces in videos with a ResNet18 + GRU model" width="49%">
+  <img src="assets/card-facerecog.svg" alt="Face Recognition: checks employee identity by matching faces in real time" width="49%">
+  <img src="assets/card-scheduler.svg" alt="Class Scheduler: clash-free timetables with a genetic algorithm" width="49%">
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Let's build. Open to analyst, ML engineer and AI engineer roles." width="100%">
+</p>

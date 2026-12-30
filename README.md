@@ -21,5 +21,17 @@
 </p>
 
 <p align="center">
+  <img src="assets/contrib-title.svg" alt="Contributions, snake mode" width="100%">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nightcrawler2608/nightcrawler2608/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nightcrawler2608/nightcrawler2608/output/snake-light.svg">
+    <img alt="A snake eating the squares of my contribution graph" src="https://raw.githubusercontent.com/nightcrawler2608/nightcrawler2608/output/snake-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
   <img src="assets/footer.svg" alt="Let's build. Open to analyst, ML engineer and AI engineer roles." width="100%">
 </p>
